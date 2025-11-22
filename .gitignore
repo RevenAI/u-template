@@ -1,0 +1,34 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+logs/
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Env files
+#.env
+.env.example
+.env.local
+.env.*.local
+
+# VS Code settings
+.vscode/
+
+# Optional: if using jest
+coverage/
+
+# Optional: if using IDE-specific settings
+.idea/
